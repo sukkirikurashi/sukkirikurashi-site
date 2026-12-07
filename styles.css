@@ -1202,3 +1202,27 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #8a6a4a; outline-off
     margin: 0 auto;
   }
 }
+/* お知らせ：全項目の余白・開始位置を統一 */
+#news .news-item {
+  padding: 14px 16px;
+  border-left: 3px solid transparent;
+}
+
+/* お知らせ：開催・出演予定 */
+#news .news-item.is-upcoming {
+  background: #F8F6F2;
+  border-left-color: #B5A58F;
+  border-radius: 4px;
+}
+
+/* 受付中・出演予定などのラベル */
+#news .news-status {
+  display: inline-block;
+  font-size: 11px;
+  color: #8C7359;
+  border: 1px solid #C9BBA9;
+  border-radius: 3px;
+  padding: 2px 7px;
+  margin-right: 7px;
+  white-space: nowrap;
+}
